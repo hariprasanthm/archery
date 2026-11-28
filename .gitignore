@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.data
+server/.data
+*.log
+coverage
+ArcheryVerse*.zip

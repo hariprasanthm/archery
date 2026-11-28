@@ -1,0 +1,45 @@
+{
+  "name": "@archeryverse/server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json --noEmit",
+    "seed": "tsx src/seed/run.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "luxon": "^3.7.2",
+    "mongodb-memory-server": "^10.4.3",
+    "mongoose": "^8.24.11",
+    "node-cron": "^4.6.0",
+    "web-push": "^4.0.0",
+    "zod": "^4.6.7",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.25",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^26.6.11",
+    "@types/node-cron": "^3.0.11",
+    "@types/supertest": "^7.2.1",
+    "@types/web-push": "^3.6.4",
+    "supertest": "^7.3.2",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

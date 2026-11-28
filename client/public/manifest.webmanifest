@@ -1,0 +1,17 @@
+{
+  "name": "ArcheryVerse — Archery Academy",
+  "short_name": "ArcheryVerse",
+  "description": "Learn archery daily: lessons, streaks, quizzes, scoring simulator, practice log and AI mentor.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060c1a",
+  "theme_color": "#0a1428",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
